@@ -11,7 +11,9 @@ The HR Analytics Dashboard is a comprehensive Power BI solution designed to anal
 
 ## 🖼️ Dashboard Preview
 
-![Dashboard Screenshot](Screenshot 2026-06-16 004422.png)
+![Dashboard Screenshot](dashboard.png)
+
+
 
 ---
 
